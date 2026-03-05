@@ -58,7 +58,7 @@
     "cypress": "^13.5.0",
     "eslint": "^8.35.0",
     "eslint-plugin-vue": "^9.9.0",
-    "jsdom": "^22.1.0",
+    "jsdom": "^28.1.0",
     "semver": ">=7.5.2",
     "terser": "^5.4.0",
     "typescript": "^5.9.3",
